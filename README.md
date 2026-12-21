@@ -11,7 +11,7 @@ This project implements a reliable **two-node Controller Area Network (CAN) comm
 
 ---
 
-## âœ¨ Features
+## Features
 
 * **Two-Node Bidirectional CAN Bus:** Reliable half-duplex differential communication at 500 kbps using MCP2515 controllers and TJA1050 transceivers.
 * **Graphical LCD Status Display:** Both nodes feature dedicated graphical LCDs displaying live transmit/receive status, message payloads, and bus health.
