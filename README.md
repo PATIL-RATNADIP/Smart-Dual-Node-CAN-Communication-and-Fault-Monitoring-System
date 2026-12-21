@@ -93,17 +93,26 @@ This project implements a reliable **two-node Controller Area Network (CAN) comm
 ## Suggested Repository Structure
 
 ```text
-arduino-mega-mcp2515-can-bus/
-node1_transmitter/
- node1_transmitter.ino     # Node 1 firmware (TX/RX, GLCD, EEPROM)
- node2_receiver/
-node2_receiver.ino        # Node 2 firmware (TX/RX, GLCD, EEPROM)
- dashboard/
- can_monitor_dashboard.py  # Optional PC graphical dashboard script
- block_diagram.png         # System architecture diagram
- wiring_diagram.png        # Pinout and bus termination schematic
- media/                        # Hardware photos & demo videos
- README.md
+Smart-Dual-Node-CAN-Communication/
+│
+├── node1/
+│   └── node1.ino
+│
+├── node2/
+│   └── node2.ino
+│
+├── images/
+│   ├── project_setup.jpg
+│   ├── node1_display.jpg
+│   ├── node2_display.jpg
+│   ├── block_diagram.png
+│   └── wiring_diagram.png
+│
+├── docs/
+│   └── project_report.pdf
+│
+└── README.md
+
 ```
 
 ---
