@@ -120,7 +120,7 @@ Smart-Dual-Node-CAN-Communication/
 ## How to Run
 
 1. Install the **Arduino IDE** and add the required CAN (`mcp_can` / `arduino-mcp2515`) and graphical LCD libraries via the Library Manager.
-2. Wire **Node 1** and **Node 2** according to the pinout table above, connecting `CAN_H` to `CAN_H` and `CAN_L` to `CAN_L` with 120Î© termination on both ends.
+2. Wire **Node 1** and **Node 2** according to the pinout table above, connecting `CAN_H` to `CAN_H` and `CAN_L` to `CAN_L` with 120 ohm termination on both ends.
 3. Open `node1_transmitter.ino` and verify the MCP2515 crystal frequency (`MCP_8MHZ` or `MCP_16MHZ`) and baud rate (`CAN_500KBPS`).
 4. Select **Arduino Mega or Mega 2560** and the correct COM port, then upload to Node 1.
 5. Repeat the upload process for `node2_receiver.ino` on Node 2.
