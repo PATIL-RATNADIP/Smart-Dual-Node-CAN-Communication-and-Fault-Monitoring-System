@@ -1,11 +1,11 @@
 
-# Two-Node CAN Bus Communication & Monitoring System (Arduino Mega 2560 + MCP2515)
+# Smart Dual-Node CAN Communication and Fault Monitoring System
 
 ![Platform](https://img.shields.io/badge/Platform-Arduino%20Mega%202560-00979D?logo=arduino) ![Protocol](https://img.shields.io/badge/Protocol-CAN%20Bus%20(500%20kbps)-007EC6) ![Controller](https://img.shields.io/badge/Controller-MCP2515%20(SPI)-E05D44) ![Academic Year](https://img.shields.io/badge/Academic%20Year-2026--2027-4C1)
 
 ---
 
-## ðŸ“Œ Overview
+## Overview
 
 This project implements a reliable **two-node Controller Area Network (CAN) communication system** using two **Arduino Mega 2560** boards interfaced with **MCP2515 CAN controllers** over SPI (operating at **500 kbps**). Designed as a foundation for industrial automation and diagnostics, the system supports bidirectional data exchange, push-button event triggering, real-time status display on graphical LCDs, and built-in communication fault detection.
 
@@ -25,7 +25,7 @@ This project implements a reliable **two-node Controller Area Network (CAN) comm
 
 ---
 
-## ðŸ› ï¸ Hardware Requirements
+## Hardware Requirements
 
 | Sr. No. | Component | Quantity | Function |
 | :---: | :--- | :---: | :--- |
@@ -39,9 +39,9 @@ This project implements a reliable **two-node Controller Area Network (CAN) comm
 
 ---
 
-## ðŸ”Œ Circuit Connections
+## Circuit Connections
 
-### Arduino Mega 2560 â†” MCP2515 (Same for Node 1 & Node 2)
+### Arduino Mega 2560, MCP2515 (Same for Node 1 & Node 2)
 
 | MCP2515 Pin | Arduino Mega 2560 Pin | Description |
 | :--- | :--- | :--- |
@@ -64,7 +64,7 @@ This project implements a reliable **two-node Controller Area Network (CAN) comm
 
 ---
 
-## ðŸ’» Software Requirements
+## Software Requirements
 
 * **Arduino IDE** (v2.x recommended)
 * **Required Libraries:**
@@ -76,7 +76,7 @@ This project implements a reliable **two-node Controller Area Network (CAN) comm
 
 ---
 
-## âš™ï¸ Working Principle
+##  Working Principle
 
 1. **Initialization:** Both Node 1 and Node 2 initialize SPI, configure their MCP2515 controllers to **500 kbps**, set up their graphical LCDs, and load previous TX/RX counters or fault logs from EEPROM.
 2. **Standard & Event-Driven Communication:**
@@ -90,26 +90,25 @@ This project implements a reliable **two-node Controller Area Network (CAN) comm
 
 ---
 
-## ðŸ“‚ Suggested Repository Structure
+## Suggested Repository Structure
 
 ```text
 arduino-mega-mcp2515-can-bus/
-â”œâ”€â”€ node1_transmitter/
-â”‚   â””â”€â”€ node1_transmitter.ino     # Node 1 firmware (TX/RX, GLCD, EEPROM)
-â”œâ”€â”€ node2_receiver/
-â”‚   â””â”€â”€ node2_receiver.ino        # Node 2 firmware (TX/RX, GLCD, EEPROM)
-â”œâ”€â”€ dashboard/
-â”‚   â””â”€â”€ can_monitor_dashboard.py  # Optional PC graphical dashboard script
-â”œâ”€â”€ docs/
-â”‚   â”œâ”€â”€ block_diagram.png         # System architecture diagram
-â”‚   â””â”€â”€ wiring_diagram.png        # Pinout and bus termination schematic
-â”œâ”€â”€ media/                        # Hardware photos & demo videos
-â””â”€â”€ README.md
+node1_transmitter/
+ node1_transmitter.ino     # Node 1 firmware (TX/RX, GLCD, EEPROM)
+ node2_receiver/
+node2_receiver.ino        # Node 2 firmware (TX/RX, GLCD, EEPROM)
+ dashboard/
+ can_monitor_dashboard.py  # Optional PC graphical dashboard script
+ block_diagram.png         # System architecture diagram
+ wiring_diagram.png        # Pinout and bus termination schematic
+ media/                        # Hardware photos & demo videos
+ README.md
 ```
 
 ---
 
-## ðŸš€ How to Run
+## How to Run
 
 1. Install the **Arduino IDE** and add the required CAN (`mcp_can` / `arduino-mcp2515`) and graphical LCD libraries via the Library Manager.
 2. Wire **Node 1** and **Node 2** according to the pinout table above, connecting `CAN_H` to `CAN_H` and `CAN_L` to `CAN_L` with 120Î© termination on both ends.
@@ -121,7 +120,7 @@ arduino-mega-mcp2515-can-bus/
 
 ---
 
-## ðŸ”® Future Scope
+## Future Scope
 
 * **Expanded Fault Diagnostics:** Full OBD-II / J1939-style diagnostic trouble code (DTC) reporting.
 * **Advanced EEPROM Analytics:** Circular buffer ring-logging with RTC timestamps for historical fault review.
@@ -132,7 +131,7 @@ arduino-mega-mcp2515-can-bus/
 
 ---
 
-## ðŸ“¸ Project Demonstration
+## Project Demonstration
 
 Add photographs and videos of the completed hardware setup here.
 
@@ -146,6 +145,6 @@ Add photographs and videos of the completed hardware setup here.
 
 ---
 
-## ðŸ“„ License
+## License
 
 This project is open-source and intended for educational and academic use.
