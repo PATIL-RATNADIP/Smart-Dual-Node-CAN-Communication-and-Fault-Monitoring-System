@@ -31,9 +31,9 @@ This project implements a reliable **two-node Controller Area Network (CAN) comm
 | :---: | :--- | :---: | :--- |
 | 1 | Arduino Mega 2560 | 2 | Main microcontroller for Node 1 and Node 2 |
 | 2 | MCP2515 CAN Bus Module (with TJA1050) | 2 | SPI-to-CAN controller and transceiver (500 kbps) |
-| 3 | Graphical LCD Display (e.g., 128Ã—64 GLCD) | 2 | Displays live communication status & fault alerts |
+| 3 | Graphical LCD Display (e.g., 128—64 GLCD) | 2 | Displays live communication status & fault alerts |
 | 4 | Push Button | 2 | Triggers test frames and fault/reset events |
-| 5 | 120Î© Termination Resistor | 2 | Proper CAN bus impedance matching (at both ends) |
+| 5 | Termination Resistor | 2 | Proper CAN bus impedance matching (at both ends) |
 | 6 | Jumper Wires & Breadboard | As required | Circuit prototyping and interconnections |
 | 7 | USB Cables / 5V Power Supply | 2 | Power and serial telemetry for both nodes |
 
